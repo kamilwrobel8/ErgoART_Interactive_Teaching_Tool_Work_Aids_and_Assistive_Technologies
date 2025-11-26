@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive Teaching Tool – Work Aids & Assistive Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Interactive Teaching Tool – Work Aids & Assistive Technologies</h1>
+    <p class="subtitle">
+      Match appropriate assistive technologies to workplace scenarios involving workers with functional limitations.
+    </p>
+  </header>
+
+  <main class="layout">
+    <!-- Scenario panel -->
+    <section id="scenario-panel" class="panel">
+      <h2>Scenario</h2>
+
+      <div class="scenario-select-row">
+        <label for="scenario-select">Choose scenario:</label>
+        <select id="scenario-select"></select>
+      </div>
+
+      <div class="scenario-variant-row">
+        <button id="random-variant-btn" type="button">Randomise case (A–C)</button>
+        <span id="current-variant-label"></span>
+      </div>
+
+      <div id="scenario-description" class="scenario-description"></div>
+
+      <div class="scenario-controls">
+        <button id="back-to-scenarios-btn" type="button">Back to scenario list</button>
+      </div>
+    </section>
+
+    <!-- Catalogue panel -->
+    <section id="catalog-panel" class="panel">
+      <h2>Assistive technology catalogue</h2>
+
+      <div class="catalog-category-row">
+        <label for="category-select">Category:</label>
+        <select id="category-select"></select>
+      </div>
+
+      <div id="technology-list" class="technology-list">
+        <!-- Filled dynamically -->
+      </div>
+    </section>
+
+    <!-- Selection & feedback panel -->
+    <section id="selection-panel" class="panel">
+      <h2>Selected technologies</h2>
+
+      <ul id="selected-list" class="selected-list">
+        <!-- Filled dynamically -->
+      </ul>
+
+      <div class="selection-controls">
+        <button id="reset-selection-btn" type="button">Reset selections</button>
+        <button id="check-solution-btn" type="button">Check my solution</button>
+      </div>
+
+      <div id="feedback" class="feedback">
+        <!-- Feedback after evaluation -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      This tool is part of a teaching concept on Work Aids and Assistive Technology.
+      Users can repeat scenarios and variants as many times as they wish.
+    </p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
